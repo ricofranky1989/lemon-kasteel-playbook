@@ -1,0 +1,19 @@
+{
+  "name": "lemon-kasteel-playbook",
+  "version": "1.0.0",
+  "description": "Lemon & Kasteel Operations Playbook with AI chat assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
